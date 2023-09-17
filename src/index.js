@@ -1,17 +1,17 @@
 "use strict";
 
 import React from 'react';
-import Base from "@flownet/form-node-core/dist/zero";
+import Layout from "@flownet/react-layout-asya";
 
 import Box from '@mui/material/Box';
 import LinearProgress from '@mui/material/LinearProgress';
 
 export default (props) => {
     return (
-        <Base {...props}>
+        <Layout {...props}>
             <Box sx={{ width: '100%' }}>
                 <LinearProgress />
             </Box>
-        </Base>
+        </Layout>
     );
 }
