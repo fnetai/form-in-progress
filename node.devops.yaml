@@ -4,10 +4,10 @@ targets:
     deploy:
       params:
         name: "@flownet/form-in-progress"
-        version: 0.2.1
+        version: 0.2.2
     build:
-      id: 07379b81-4c6b-4827-8a80-1931056a4385
-      ts: 1694977138249
+      id: 706c806f-da24-4e2a-abcd-2f71d954607e
+      ts: 1694985996904
   - name: gitlab
     deploy:
       params:
@@ -15,5 +15,5 @@ targets:
         branch: staging
     enabled: true
     build:
-      id: 07379b81-4c6b-4827-8a80-1931056a4385
-      ts: 1694977146983
+      id: 706c806f-da24-4e2a-abcd-2f71d954607e
+      ts: 1694986005495
