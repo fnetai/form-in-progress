@@ -1,19 +1,11 @@
 targets:
   - name: npm
     enabled: true
-    deploy:
-      params:
-        name: "@flownet/form-in-progress"
-        version: 0.2.4
-    build:
-      id: IieF2NAPtCOsGJWnSJXRGPL4
-      ts: 1696559538049
-  - name: gitlab
-    deploy:
-      params:
-        name: form-in-progress
-        branch: staging
+    params:
+      name: "@flownet/form-in-progress"
+      version: 0.2.5
+  - name: gcs
     enabled: true
-    build:
-      id: IieF2NAPtCOsGJWnSJXRGPL4
-      ts: 1696559546895
+    params:
+      name: "@flownet/form-in-progress"
+      version: 0.2.5
