@@ -1,4 +1,10 @@
 name: form-in-progress
 
-npm::name: "@flownet/form-in-progress"
+npm::name: "@fnet/form-in-progress"
 s::repo.url: https://gitlab.com/fnetai/form-in-progress.git
+
+features:
+  cli: false
+  s::app.extend: false
+
+  t::dev::s::app.extend: true  
