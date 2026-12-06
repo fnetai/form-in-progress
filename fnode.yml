@@ -1,7 +1,7 @@
 name: form-in-progress
 
 npm::name: "@fnet/form-in-progress"
-s::repo.url: https://gitlab.com/fnetai/form-in-progress.git
+s::repo.url: https://github.com/fnetai/form-in-progress.git
 
 features:
   cli: false
