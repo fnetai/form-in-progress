@@ -4,6 +4,7 @@ npm::name: "@fnet/form-in-progress"
 s::repo.url: https://github.com/fnetai/form-in-progress.git
 
 features:
+  s::runtime.type: bun
   cli: false
   s::app.extend: false
 
